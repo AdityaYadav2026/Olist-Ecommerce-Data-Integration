@@ -39,6 +39,7 @@ This project focuses on developing a Big Data integration and analytics solution
 
 ## Project Structure
 
+```text
 B142_Data_Integration/
 │
 ├── data/
@@ -52,6 +53,7 @@ B142_Data_Integration/
 │
 ├── README.md
 └── requirements.txt
+```
 
 - `data/raw/` – Original CSV datasets.
 - `data/processed/` – Cleaned and processed datasets.
