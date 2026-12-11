@@ -1,0 +1,6 @@
+# B142 Data Integration Project
+# Python dependencies
+
+pyspark==3.5.10
+pandas
+matplotlib
