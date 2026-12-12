@@ -116,8 +116,16 @@ B142_Data_Integration/
 └── README.md
 ```
 
+## 6. System Architecture
 
-## 6. Installation and Environment Setup
+The following diagram illustrates the overall architecture of
+Apache Spark-based data integration solution, showing workflow
+from raw data ingestion to analytical outputs.
+
+![Apache Spark Data Integration Architecture](docs/architecture.png)
+
+
+## 7. Installation and Environment Setup
 
 ### Prerequisites
 
@@ -164,7 +172,7 @@ The Hadoop binary directory should contain the required Windows support files, i
 
 *Note: Replace the Java path with the actual installation directory on your computer. These PowerShell environment settings apply to the current terminal session.*
 
-## 7. Running the Project
+## 8. Running the Project
 
 Before execution, confirm that:
 
@@ -192,7 +200,7 @@ The main execution script coordinates the following stages:
 
 The Spark session is stopped after successful pipeline execution.
 
-## 8. Data Processing and Integration
+## 9. Data Processing and Integration
 
 ### Data Preprocessing
 
@@ -232,7 +240,7 @@ Each record represents one order item and includes:
 
 Aggregations are performed before joining relevant datasets to prevent unintended row multiplication.
 
-## 9. Analytical Operations
+## 10. Analytical Operations
 
 Spark SQL is used to perform eight analytical operations:
 
@@ -247,7 +255,7 @@ Spark SQL is used to perform eight analytical operations:
 
 The analytical outputs are exported as nine CSV files, including separate customer review summary and review distribution reports.
 
-## 10. Output Files
+## 11. Output Files
 
 ### Processed Datasets
 
@@ -292,7 +300,7 @@ Eight PNG graphs are generated in `results/graphs/`:
 08_order_status_analysis.png
 ```
 
-## 11. Results Summary
+## 12. Results Summary
 
 The project generates the following outputs after successful execution:
 
@@ -305,13 +313,13 @@ All generated files are saved in `data/processed/` and `results/` directories.
 Detailed analytical findings, visualisations and the project evaluation are presented in project report.
 
 
-## 12. Repository
+## 13. Repository
 
 The complete source code and project files are available on GitHub:
 
 **GitHub Repository:** [Olist E-Commerce Data Integration](https://github.com/AdityaYadav2026/Olist-Ecommerce-Data-Integration)
 
-## 13. Project Information
+## 14. Project Information
 
 - **Project:** B142 – Data Integration Project
 - **Project Title:** Design and Implementation of an Apache Spark-Based Data Integration Solution Using the Brazilian E-Commerce Dataset
